@@ -1,0 +1,94 @@
+.custom-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.custom-logo {
+  font-size: 50px;
+  color: #c7a96b;
+  cursor: pointer;
+  margin-left: -26%;
+}
+
+.custom-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.custom-nav-links li {
+  position: relative;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 300;
+  position: relative;
+}
+
+/* Underline Animation */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: #c7a96b;
+  transition: 0.3s ease;
+}
+
+/* Hover Only Current Item */
+.nav-item:hover::after {
+  width: 100%;
+}
+
+.custom-dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  min-width: 180px;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 10px;
+  display: none;
+}
+
+.custom-dropdown-menu p {
+  color: white;
+  padding: 10px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.custom-dropdown-menu p:hover {
+  color: #c7a96b;
+}
+
+.custom-dropdown:hover .custom-dropdown-menu {
+  display: block;
+}
+
+.custom-reserve-btn {
+  background: transparent;
+  border: 2px solid #c7a96b;
+  color: white;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.custom-reserve-btn:hover {
+  background: #c7a96b;
+  color: black;
+}

@@ -1,0 +1,154 @@
+/* Sections.css */
+
+
+
+
+
+.section{
+  width:100%;
+  min-height:100vh;
+  background:#000;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:80px;
+  padding:80px 8%;
+}
+
+.reverse{
+  flex-direction:row-reverse;
+}
+
+.section-image{
+  flex:1;
+}
+
+.section-image img{
+  width:100%;
+  max-width:750px;
+  display:block;
+  transition:0.5s;
+}
+
+.section-image img:hover{
+  transform:scale(1.03);
+}
+
+.section-content{
+  flex:1;
+  color:#fff;
+}
+
+.section-content h1{
+    padding: -2%;
+  font-size:2rem;
+  font-weight:200;
+  color: red;
+  line-height:1.1;
+  margin-bottom:30px;
+  font-family:Georgia, serif;
+}
+
+.section-content p{
+  font-size:1.3rem;
+  line-height:1.8;
+  margin-bottom:30px;
+  color:#f1f1f1;
+}
+
+.section-content button{
+  background:transparent;
+  border:none;
+  color:#b5965a;
+  font-size:1.1rem;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.section-content button:hover{
+  color:#fff;
+}
+
+/* Tablet */
+
+@media(max-width:1024px){
+
+  .section{
+    gap:40px;
+    padding:60px 5%;
+  }
+
+  .section-content h1{
+    font-size:3.5rem;
+  }
+
+  .section-content p{
+    font-size:1.1rem;
+  }
+}
+
+.about-header2{
+  width:100%;
+  min-height:100vh;
+  background-image:url("/src/img/aa1.png");
+  background-size:cover;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  padding:80px 8%;
+}
+.aa{
+  font-size:3rem;
+  font-weight:200;
+  color: red;
+  line-height:1.1;
+  margin-bottom:30px;
+  font-family:Georgia, serif;
+}
+/* Mobile */
+
+@media(max-width:768px){
+
+  .section,
+  .reverse{
+    flex-direction:column;
+    text-align:center;
+    min-height:auto;
+    padding:60px 20px;
+  }
+
+  .section-image,
+  .section-content{
+    width:100%;
+  }
+
+  .section-content h1{
+    font-size:2.5rem;
+    margin-bottom:20px;
+  }
+
+  .section-content p{
+    font-size:1rem;
+    line-height:1.7;
+  }
+
+  .section-content button{
+    font-size:1rem;
+  }
+}
+
+/* Small Mobile */
+
+@media(max-width:480px){
+
+  .section-content h1{
+    font-size:2rem;
+  }
+
+  .section-content p{
+    font-size:0.95rem;
+  }
+}
